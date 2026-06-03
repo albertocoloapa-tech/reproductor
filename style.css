@@ -1,0 +1,379 @@
+/* ===== FONDO GENERAL ===== */
+
+body{
+
+margin:0;
+padding:0;
+
+background-color:#001122;
+
+background-image:url("escenario.png");
+
+background-size:cover;
+
+background-position:center;
+
+background-repeat:no-repeat;
+
+height:100vh;
+
+overflow-y:auto;
+
+font-family:Arial;
+
+text-align:center;
+
+color:white;
+
+}
+
+/* ===== TITULO ===== */
+
+.titulo{
+
+margin-top:40px;
+
+font-size:60px;
+
+color:cyan;
+
+text-shadow:
+0px 0px 10px cyan,
+0px 0px 20px cyan,
+0px 0px 40px cyan;
+
+animation:brillo 2s infinite;
+
+}
+
+/* ===== LISTA ===== */
+
+.lista{
+
+margin-top:80px;
+
+}
+
+/* ===== BOTONES ===== */
+
+button{
+
+padding:20px 40px;
+
+margin:15px;
+
+font-size:25px;
+
+background:rgba(0,255,255,0.7);
+
+color:white;
+
+border:none;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:0.5s;
+
+box-shadow:
+0px 0px 10px cyan,
+0px 0px 20px cyan;
+
+}
+
+/* ===== EFECTO BOTONES ===== */
+
+button:hover{
+
+transform:scale(1.1);
+
+background:magenta;
+
+box-shadow:
+0px 0px 20px magenta,
+0px 0px 40px magenta;
+
+}
+
+/* ===== TRANSICION ===== */
+
+#transicion{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:url("portal.gif");
+
+background-size:cover;
+
+background-position:center;
+
+display:none;
+
+z-index:9999;
+
+}
+
+/* ===== CONTENEDOR ===== */
+
+.contenedor{
+
+margin-top:20px;
+
+text-align:center;
+
+}
+/* ===== VIDEO ===== */
+
+video{
+
+width:500px;
+
+max-width:90%;
+
+border-radius:20px;
+
+box-shadow:
+0px 0px 20px cyan,
+0px 0px 40px magenta;
+
+margin-top:10px;
+
+}
+
+/* ===== NOMBRE ===== */
+
+#nombre{
+
+font-size:45px;
+
+margin-top:20px;
+
+color:cyan;
+
+text-shadow:
+0px 0px 10px cyan,
+0px 0px 20px cyan;
+
+}
+
+/* ===== INFORMACION ===== */
+
+#info{
+
+font-size:22px;
+
+width:70%;
+
+margin:auto;
+
+margin-top:20px;
+
+color:white;
+
+text-shadow:
+0px 0px 10px white;
+
+}
+
+/* ===== GIF ABAJO ===== */
+
+#gif{
+
+width:250px;
+
+height:250px;
+
+margin-top:30px;
+
+border-radius:20px;
+
+box-shadow:
+0px 0px 20px cyan,
+0px 0px 40px cyan;
+
+}
+
+/* ===== BIENVENIDA ===== */
+
+.bienvenida{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+height:100vh;
+
+}
+
+/* ===== GIF BIENVENIDA ===== */
+
+.gifBienvenida{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+z-index:-1;
+
+}
+
+/* ===== TEXTO BIENVENIDA ===== */
+
+.textoBienvenida{
+
+font-size:80px;
+
+color:cyan;
+
+text-shadow:
+0px 0px 10px cyan,
+0px 0px 30px cyan,
+0px 0px 60px cyan;
+
+animation:brillo 2s infinite;
+
+}
+
+/* ===== BOTON ENTRAR ===== */
+
+.botonEntrar{
+
+padding:20px 60px;
+
+font-size:35px;
+
+background:rgba(255,0,255,0.7);
+
+border:none;
+
+border-radius:20px;
+
+color:white;
+
+cursor:pointer;
+
+margin-top:40px;
+
+transition:0.5s;
+
+box-shadow:
+0px 0px 20px magenta,
+0px 0px 40px magenta;
+
+}
+
+/* ===== HOVER ENTRAR ===== */
+
+.botonEntrar:hover{
+
+transform:scale(1.1);
+
+background:cyan;
+
+box-shadow:
+0px 0px 20px cyan,
+0px 0px 40px cyan;
+
+}
+
+/* ===== ANIMACION ===== */
+
+@keyframes brillo{
+
+0%{
+
+text-shadow:
+0px 0px 10px cyan,
+0px 0px 20px cyan;
+
+}
+
+50%{
+
+text-shadow:
+0px 0px 20px cyan,
+0px 0px 40px cyan,
+0px 0px 80px cyan;
+
+}
+
+100%{
+
+text-shadow:
+0px 0px 10px cyan,
+0px 0px 20px cyan;
+
+}
+
+}
+/* ===== PERSONAJE ESQUINA INFERIOR DERECHA ===== */
+
+.personaje{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+width:180px;
+
+height:auto;
+
+z-index:1000;
+
+pointer-events:none;
+
+filter:drop-shadow(0px 0px 15px cyan);
+
+animation:flotar 3s ease-in-out infinite;
+
+}
+
+/* ===== ANIMACION PERSONAJE ===== */
+
+@keyframes flotar{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+#estado{
+
+font-size:22px;
+
+color:yellow;
+
+margin-top:10px;
+
+text-shadow:
+0px 0px 10px yellow;
+
+}
